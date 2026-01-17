@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PayPal Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f7fa;
+    }
+
+    /* Header */
+    header {
+      background: #003087;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      margin: 0;
+    }
+
+    header button {
+      background: #009cde;
+      border: none;
+      padding: 8px 14px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+    }
+
+    /* Balance Card */
+    .balance-card {
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .balance-card h3 {
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .balance {
+      font-size: 32px;
+      color: #003087;
+      font-weight: bold;
+    }
+
+    .actions button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .send {
+      background: #009cde;
+      color: white;
+    }
+
+    .request {
+      background: #e1e7ef;
+    }
+
+    /* Transactions */
+    .transactions {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .transactions h3 {
+      margin-bottom: 15px;
+    }
+
+    .transaction {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .transaction:last-child {
+      border-bottom: none;
+    }
+
+    .transaction span {
+      font-size: 14px;
+    }
+
+    .credit {
+      color: green;
+      font-weight: bold;
+    }
+
+    .debit {
+      color: red;
+      font-weight: bold;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>PayPal</h2>
+  <button>Log out</button>
+</header>
+
+<div class="container">
+
+  <!-- Balance -->
+  <div class="balance-card">
+    <h3>PayPal Balance</h3>
+    <div class="balance">$2,450.00</div>
+
+    <div class="actions">
+      <button class="send">Send</button>
+      <button class="request">Request</button>
+    </div>
+  </div>
+
+  <!-- Transactions -->
+  <div class="transactions">
+    <h3>Recent Activity</h3>
+
+    <div class="transaction">
+      <span>Received from John</span>
+      <span class="credit">+ $200</span>
+    </div>
+
+    <div class="transaction">
+      <span>Netflix Subscription</span>
+      <span class="debit">- $15</span>
+    </div>
+
+    <div class="transaction">
+      <span>Online Purchase</span>
+      <span class="debit">- $120</span>
+    </div>
+
+    <div class="transaction">
+      <span>Salary Payment</span>
+      <span class="credit">+ $1,500</span>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
